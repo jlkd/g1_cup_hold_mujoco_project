@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "g1-cup-hold-mujoco"
+version = "0.1.0"
+description = "MuJoCo Sim2Sim validation for G1 bilateral cup holding"
+requires-python = ">=3.10"
+dependencies = [
+  "gymnasium>=1.2,<2",
+  "mujoco>=3.3,<4",
+  "numpy>=2,<3",
+  "stable-baselines3>=2.7,<3",
+  "torch>=2.7",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
