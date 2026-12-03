@@ -1,4 +1,7 @@
-# G1 cup holding: Isaac Lab to MuJoCo Sim2Sim
+﻿# G1 cup holding: Isaac Lab to MuJoCo Sim2Sim
+
+> **来源与范围**：Sim2Sim 任务、PPO 训练与评测脚本由本人完成；依赖 MuJoCo、Stable-Baselines3 与 Unitree G1 模型资产（各自遵循上游许可）。结果为仿真结果，不含实机验证。
+
 
 This project transfers the fixed-pelvis G1 bilateral cup-holding task from
 Isaac Lab to MuJoCo and provides separate PPO checkpoints for the two measured
